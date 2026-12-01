@@ -42,6 +42,7 @@
 | [ADS控制面、能力注册与混合部署架构](docs/ADS治理/ADS控制面、能力注册与混合部署架构.md) | ADS控制面、信任、策略联邦、能力发现和混合部署 |
 | [智能体体系与ADS运行架构](docs/智能体与ADS/智能体体系与ADS运行架构.md) | 五类智能体、ADS三端、MCP、A2A和运行治理 |
 | [模型、Agent与工具运行时架构](docs/智能体与ADS/模型Agent与工具运行时架构.md) | Model Gateway、Context Builder、Planner、Agent Runtime、Workflow、Worker和受控工具调用 |
+| [跨域基础契约与状态模型](docs/总体架构/跨域基础契约与状态模型.md) | TaskContract、DataUseGrant、ResourceLease、EvidenceBundle、Receipt、AcceptanceRecord和统一事件信封 |
 | [系统端口智能体产品与协同架构](docs/智能体与ADS/系统端口智能体产品与协同架构.md) | 受控业务任务服务、五步握手、八步调度、任务契约和回执 |
 
 ## Agent Ecology、通信会议、双闭环与算力
